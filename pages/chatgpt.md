@@ -1,6 +1,6 @@
 # ChatGPT (OpenAI) 订阅价格对比：全系卡网底价、官方低价区与 API 中转（每日更新）
 
-> 最新同步：2027-01-02 09:32（北京时间） · 实时 10 分钟刷新版：[https://www.agitop.cc/brands/chatgpt](https://www.agitop.cc/brands/chatgpt) · 返回 [总榜首页](../README.md)
+> 最新同步：2027-01-02 21:20（北京时间） · 实时 10 分钟刷新版：[https://www.agitop.cc/brands/chatgpt](https://www.agitop.cc/brands/chatgpt) · 返回 [总榜首页](../README.md)
 
 ## App Store 49 国官方订阅低价参考
 
@@ -12,22 +12,22 @@
 
 | 商品规格 | 参考最低价 | 在售报价数 | 活跃渠道数 | 实时详情 |
 | --- | --- | --- | --- | --- |
-| **ChatGPT Plus 成品号** | **实时底价** | 9615 条 | 1012 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/chatgpt-plus-account) |
-| **ChatGPT Plus 代充** | **实时底价** | 14542 条 | 1598 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/chatgpt-plus-recharge) |
-| **ChatGPT Pro 成品号** | **实时底价** | 2386 条 | 292 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/chatgpt-pro-all-account) |
-| **ChatGPT Pro 代充** | **实时底价** | 25844 条 | 1525 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/chatgpt-pro-all-recharge) |
-| **ChatGPT Codex Free 成品号** | **实时底价** | 654 条 | 274 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/chatgpt-codex-free) |
-| **Codex 官方额度** | **实时底价** | 5565 条 | 523 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/chatgpt-codex) |
-| **Codex 中转站充值** | **实时底价** | 891 条 | 126 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/chatgpt-codex-relay) |
-| **ChatGPT Team / Business** | **实时底价** | 3573 条 | 542 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/chatgpt-team) |
+| **ChatGPT Plus 成品号** | **实时底价** | 9307 条 | 993 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/chatgpt-plus-account) |
+| **ChatGPT Plus 代充** | **实时底价** | 14276 条 | 1577 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/chatgpt-plus-recharge) |
+| **ChatGPT Pro 成品号** | **实时底价** | 2267 条 | 286 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/chatgpt-pro-all-account) |
+| **ChatGPT Pro 代充** | **实时底价** | 24752 条 | 1522 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/chatgpt-pro-all-recharge) |
+| **ChatGPT Codex Free 成品号** | **实时底价** | 622 条 | 270 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/chatgpt-codex-free) |
+| **Codex 官方额度** | **实时底价** | 5294 条 | 521 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/chatgpt-codex) |
+| **Codex 中转站充值** | **实时底价** | 883 条 | 125 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/chatgpt-codex-relay) |
+| **ChatGPT Team / Business** | **实时底价** | 3376 条 | 554 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/chatgpt-team) |
 | **ChatGPT Go 成品号** | **实时底价** | 6 条 | 6 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/chatgpt-go-account) |
-| **ChatGPT Go** | **实时底价** | 2519 条 | 615 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/chatgpt-go) |
-| **ChatGPT 普通号** | **实时底价** | 1415 条 | 429 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/chatgpt-normal) |
-| **ChatGPT 共享拼车** | **实时底价** | 549 条 | 99 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/chatgpt-shared) |
-| **ChatGPT 资格与辅助服务** | **实时底价** | 1860 条 | 396 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/chatgpt-service) |
-| **ChatGPT 生图额度** | **实时底价** | 104 条 | 36 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/chatgpt-image) |
-| **ChatGPT 镜像站** | **实时底价** | 342 条 | 108 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/chatgpt-mirror) |
-| **ChatGPT 反代凭据** | **实时底价** | 865 条 | 295 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/chatgpt-credential) |
+| **ChatGPT Go** | **实时底价** | 2423 条 | 612 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/chatgpt-go) |
+| **ChatGPT 普通号** | **实时底价** | 1379 条 | 428 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/chatgpt-normal) |
+| **ChatGPT 共享拼车** | **实时底价** | 521 条 | 95 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/chatgpt-shared) |
+| **ChatGPT 资格与辅助服务** | **实时底价** | 1543 条 | 368 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/chatgpt-service) |
+| **ChatGPT 生图额度** | **实时底价** | 98 条 | 34 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/chatgpt-image) |
+| **ChatGPT 镜像站** | **实时底价** | 333 条 | 106 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/chatgpt-mirror) |
+| **ChatGPT 反代凭据** | **实时底价** | 743 条 | 278 家 | [查实时库存与质保 →](https://www.agitop.cc/cards/chatgpt-credential) |
 
 ## GPT / Codex API 中转站参考单价（每百万 Token 人民币）
 
